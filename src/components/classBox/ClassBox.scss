@@ -1,0 +1,53 @@
+.class-box {
+  width: 100%;
+  max-width: 640px; /* đổi từ 900px về 640px cho khớp hook device */
+  padding: 20px 28px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  margin: 16px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: 0.2s ease;
+  font-size: 18px;
+  font-weight: 500;
+  border: 1px solid #e5e5e5;
+  min-height: 80px;
+}
+
+/* Hiệu ứng khi hover (chủ yếu cho PC) */
+.class-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+  background-color: #f9f9f9;
+}
+
+/* Hiệu ứng khi nhấn */
+.class-box:active {
+  transform: scale(0.98);
+  background-color: #f1f1f1;
+}
+
+/* =====================
+   MOBILE STYLE
+   ===================== */
+@media (max-width: 640px) {
+  .class-box {
+    max-width: 100%;
+    padding: 12px 14px;
+    font-size: 15px;
+    border-radius: 10px;
+    min-height: 60px;
+  }
+
+  /* Trên mobile không cần hover animation */
+  .class-box:hover {
+    transform: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    background-color: #ffffff;
+  }
+
+  .class-box:active {
+    transform: scale(0.97);
+    background-color: #f3f3f3;
+  }
+}

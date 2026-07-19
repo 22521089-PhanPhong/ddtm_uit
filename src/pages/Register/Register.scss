@@ -1,0 +1,127 @@
+.login_wrap {
+  width: 100%;
+  height: 100vh;
+  background-color: #0056b3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden; /* không cho xuất hiện scrollbar */
+}
+
+/* Background + blur */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.45;
+    filter: blur(3px);
+  }
+}
+
+/* Box đăng ký */
+.login-box {
+  position: relative;
+  z-index: 2;
+  width: 420px;
+  background: rgba(255, 255, 255, 0.92);
+  padding: 24px 32px;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  text-align: center;
+
+  h1 {
+    color: #1677ff;
+    margin-bottom: 16px;
+    font-size: 22px;
+    font-weight: 600;
+  }
+}
+
+/* Form Item */
+.ant-form-item {
+  width: 100%;
+  margin-bottom: 12px !important;
+}
+
+.ant-form-item:last-child {
+  margin-bottom: 8px !important;
+}
+
+/* Ép input full width */
+.ant-form-item-control-input-content > * {
+  width: 100%;
+}
+
+.ant-input,
+.ant-input-password,
+.ant-select,
+.ant-select-selector {
+  width: 100% !important;
+}
+
+/* Button */
+.btn {
+  width: 100%;
+  height: 40px;
+  font-size: 15px;
+  border-radius: 8px;
+}
+
+/* Link */
+.div_no_account {
+  margin-top: 6px;
+  font-size: 13px;
+
+  span {
+    color: #333;
+  }
+
+  a {
+    color: #1677ff;
+    font-weight: 500;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 480px) {
+  .login-box {
+    width: 90%;
+    padding: 18px 16px;
+    border-radius: 12px;
+
+    h1 {
+      font-size: 18px;
+      margin-bottom: 12px;
+    }
+  }
+
+  .btn {
+    height: 38px;
+    font-size: 14px;
+  }
+
+  .div_no_account {
+    font-size: 12px;
+  }
+}
+
+/* ================= TABLET ================= */
+@media (min-width: 481px) and (max-width: 768px) {
+  .login-box {
+    width: 360px;
+  }
+}

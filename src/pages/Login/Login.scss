@@ -1,0 +1,154 @@
+/* Login.scss */
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(3px);
+  z-index: 1;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.login_wrap {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-color: #0056b3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  overflow: hidden;
+}
+
+/* Box login */
+.login-box {
+  position: relative;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px 24px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 420px; /* chuẩn cho cả desktop lẫn mobile */
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Tiêu đề */
+.login-box h1 {
+  color: #007bff;
+  margin-bottom: 22px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* Khối input */
+.input_wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 12px;
+
+  span {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 4px;
+    font-size: 14px;
+  }
+}
+
+/* Input */
+.login-box input {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 4px 0 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s;
+
+  &:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 1px rgba(0, 123, 255, 0.3);
+  }
+}
+
+/* Button đăng nhập */
+.login-box .btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px 0;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+
+  &:hover {
+    background-color: #0056b3;
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+/* Chưa có tài khoản */
+.div_no_account {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #333;
+
+  span {
+    margin-right: 5px;
+  }
+
+  a {
+    color: #007bff;
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 480px) {
+  .login-box {
+    padding: 20px 16px;
+    border-radius: 12px;
+  }
+
+  .login-box h1 {
+    font-size: 18px;
+  }
+
+  .login-box input {
+    font-size: 13px;
+  }
+
+  .login-box .btn {
+    font-size: 14px;
+  }
+}
+
+/* ================= TABLET ================= */
+@media (min-width: 481px) and (max-width: 768px) {
+  .login-box {
+    max-width: 380px;
+  }
+}
