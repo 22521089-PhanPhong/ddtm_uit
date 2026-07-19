@@ -1,0 +1,26 @@
+.footer {
+  width: 100%;
+  text-align: center;
+  padding: 12px 8px;
+  font-size: 13px;
+  color: #666;
+  background-color: #fafafa;
+  border-top: 1px solid #e5e5e5;
+  margin-top: 20px;
+}
+
+/* PC */
+@media (min-width: 641px) {
+  .footer {
+    font-size: 14px;
+    padding: 14px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .footer {
+    font-size: 12px;
+    padding: 10px 6px;
+  }
+}

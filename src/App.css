@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+.app-container {
+  display: flex;
+  flex-direction: column; /* xếp theo cột: header trên, footer dưới */
+  min-height: 100vh; /* chiếm toàn bộ chiều cao màn hình */
+}
+
+.main-content {
+  flex: 1; /* phần thân co giãn chiếm hết phần trống giữa header & footer */
+  background: #f8f9fa;
+  /* padding: 20px; */
+  margin-top: 70px; /* khoảng cách từ header */
+}

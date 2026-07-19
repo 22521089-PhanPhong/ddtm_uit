@@ -1,0 +1,135 @@
+/* StudentClassBox.scss */
+
+.class-box {
+  width: 100%;
+  max-width: 640px;
+  padding: 14px 16px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  margin: 12px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-size: 14px;
+  border: 1px solid #e5e5e5;
+}
+
+/* ================= HEADER ================= */
+.attendance-header {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.time-box {
+  font-size: 13px;
+  color: #333;
+
+  span {
+    margin-left: 6px;
+    color: #1677ff;
+    font-weight: 500;
+  }
+}
+
+/* ================= BUTTON GROUP ================= */
+.btn-group {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  justify-content: space-between;
+}
+
+/* Nút nhỏ gọn hơn */
+.attendance-btn,
+.faceid-btn {
+  flex: 1;
+  padding: 6px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Điểm danh */
+.attendance-btn {
+  background-color: #1677ff;
+  color: #fff;
+
+  &:hover {
+    background-color: #0958d9;
+  }
+
+  &:disabled {
+    background-color: #bfbfbf;
+    cursor: not-allowed;
+  }
+}
+
+/* FaceID */
+.faceid-btn {
+  background-color: #52c41a;
+  color: #fff;
+
+  &:hover {
+    background-color: #389e0d;
+  }
+
+  &:disabled {
+    background-color: #b7eb8f;
+    cursor: not-allowed;
+  }
+}
+
+/* ================= TABLE ================= */
+.ant-table {
+  font-size: 12px;
+}
+
+.ant-table-thead > tr > th {
+  padding: 6px 8px;
+}
+
+.ant-table-tbody > tr > td {
+  padding: 6px 8px;
+}
+
+/* ================= MODAL ================= */
+.ant-modal-content {
+  border-radius: 12px;
+}
+
+.ant-modal-body {
+  padding: 12px;
+}
+
+/* Video camera */
+video {
+  width: 100%;
+  border-radius: 10px;
+  background: #000;
+}
+
+/* ================= MOBILE TUNING ================= */
+@media (max-width: 480px) {
+  .class-box {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .btn-group {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .attendance-btn,
+  .faceid-btn {
+    width: 100%;
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .time-box {
+    font-size: 12px;
+  }
+}
